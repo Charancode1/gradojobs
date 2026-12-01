@@ -117,6 +117,8 @@ Assets will be output to the `dist/` directory, ready to deploy to GitHub Pages,
 
 ## 📄 License
  HEAD
+
+ ##Positioning on Linkedin and whatsapp
 &copy; 2026 GradoHire. All rights reserved.
 
 #gradohire refinement from gradojobs
